@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# Local tools / binaries
+*.exe
+_internal/
+
+# Downloads / media
+*.mp4
+*.mkv
+*.webm
+*.part
+*.ytdl
